@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Class 10 Maths</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f2f2f2;
+    }
+    header{
+      background:#2563eb;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+    .chapter{
+      background:white;
+      margin:15px;
+      padding:15px;
+      border-radius:10px;
+    }
+    button{
+      background:#2563eb;
+      color:white;
+      border:none;
+      padding:8px 12px;
+      border-radius:6px;
+      cursor:pointer;
+      margin-top:10px;
+    }
+    .solution{
+      display:none;
+      background:#eef2ff;
+      padding:10px;
+      margin-top:10px;
+      border-radius:6px;
+    }
+  </style>
+
+  <script>
+    function showSol(id){
+      var x = document.getElementById(id);
+      if(x.style.display==="none"){
+        x.style.display="block";
+      }else{
+        x.style.display="none";
+      }
+    }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <h1>Class 10 Maths</h1>
+  <p>Chapterwise Questions & Solutions</p>
+</header>
+
+<div class="chapter">
+  <h2>Chapter 1: Real Numbers</h2>
+
+  <p><b>Q1.</b> Euclid Division Algorithm kya hai?</p>
+  <button onclick="showSol('a1')">Show / Hide Answer</button>
+
+  <div class="solution" id="a1">
+    <p>
+      Euclid Division Algorithm ke anusaar:  
+      kisi bhi do positive integers a aur b (a > b) ke liye  
+      <b>a = bq + r</b>  
+      jahan 0 ≤ r < b hota hai.
+    </p>
+  </div>
+</div>
+
+<div class="chapter">
+  <h2>Chapter 2: Polynomials</h2>
+
+  <p><b>Q1.</b> Polynomial ka zero kya hota hai?</p>
+  <button onclick="showSol('a2')">Show / Hide Answer</button>
+
+  <div class="solution" id="a2">
+    <p>
+      Polynomial ka wo maan jiske liye polynomial zero ho jata hai,  
+      use zero of polynomial kehte hain.
+    </p>
+  </div>
+</div>
+
+</body>
+</html>
